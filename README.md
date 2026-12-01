@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hi, I'm Heejin Choi 👋
 
-<!--
-**chlgmlwls/chlgmlwls** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Postdoctoral Associate at the **University of Minnesota** (Health Policy and Management)  
+Ph.D. in Mathematical Sciences, **UNIST**
 
-Here are some ideas to get you started:
+I build mathematical and machine learning models to answer *"what if"* questions in public health,
+from infectious disease transmission to opioid overdose prevention.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Research**
+- 🧮 Mechanistic models (ODE, microsimulation) combined with ML (ANN metamodels, PINN, graph attention)
+- 📊 Bayesian calibration and uncertainty quantification (Stan)
+- 🎯 Simulation-based optimization of public health interventions
+
+**Selected work**
+- [Climate_Jeju](https://github.com/chlgmlwls/Climate_Jeju): Climate change and tick-borne disease (SFTS) modeling · *PLoS Comput Biol* 2025
+- Machine learning optimal ordering in global routing problems · *Scientific Reports* 2024
+- Graph attention framework for infectious disease transmission · *BMC Public Health* 2025
+
+**Tools:** Python · R · MATLAB · Stan · PyTorch · Linux HPC
+
+🌐 [Homepage](https://sites.google.com/view/heejinchoi) · ✉️ chlgmlwls02@gmail.com
