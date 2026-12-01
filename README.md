@@ -13,9 +13,9 @@ from infectious disease transmission to opioid overdose prevention.
 
 **Selected work**
 - [Climate_Jeju](https://github.com/chlgmlwls/Climate_Jeju): Climate change and tick-borne disease (SFTS) modeling · *PLoS Comput Biol* 2025
+- Optimizing geographic naloxone distribution: A simulation-based, metamodel-assisted approach · *International Journal of Drug Policy (Submitted)* 2026
 - Machine learning optimal ordering in global routing problems · *Scientific Reports* 2024
-- Graph attention framework for infectious disease transmission · *BMC Public Health* 2025
 
 **Tools:** Python · R · MATLAB · Stan · PyTorch · Linux HPC
 
-🌐 [Homepage](https://sites.google.com/view/heejinchoi) · ✉️ chlgmlwls02@gmail.com
+🌐 [Homepage](https://sites.google.com/view/heejinchoi) · ✉️ chlgmlwls02@gmail.com · choi1102@umn.edu
