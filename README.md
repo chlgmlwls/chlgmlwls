@@ -7,9 +7,9 @@ I build mathematical and machine learning models to answer *"what if"* questions
 from infectious disease transmission to opioid overdose prevention.
 
 **Research**
-- 🧮 Mechanistic models (ODE, microsimulation) combined with ML (ANN metamodels, PINN, graph attention)
+- 🧮 Mechanistic models (ODE, microsimulation) combined with ML/DL (ANN metamodels, PINN, graph attention)
 - 📊 Bayesian calibration and uncertainty quantification (Stan)
-- 🎯 Simulation-based optimization of public health interventions
+- 🎯 Simulation-based optimization
 
 **Selected work**
 - [Climate_Jeju](https://github.com/chlgmlwls/Climate_Jeju): Climate change and tick-borne disease (SFTS) modeling · *PLoS Comput Biology* 2025
